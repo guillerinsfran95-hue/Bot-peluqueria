@@ -1,0 +1,15 @@
+{
+  "name": "peluqueria-bot",
+  "version": "1.0.0",
+  "description": "Bot de agendamiento para peluquería vía WhatsApp",
+  "main": "src/bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "qrcode-terminal": "^0.12.0",
+    "pino": "^9.0.0"
+  }
+}
